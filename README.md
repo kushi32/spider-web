@@ -1,5 +1,9 @@
 # spider-web
 
+![demo](assets/demo.gif)
+
+![found version](assets/demo-found.gif)
+
 A spider that lives on a webpage. It chases a fly at your cursor,
 legs stepping in a real alternating gait, and spins silk webs
 anchored to the letters and cards on the page. Stop moving and it
