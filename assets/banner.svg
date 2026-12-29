@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#241b52"/><stop offset="0.55" stop-color="#4b3a8f"/><stop offset="1" stop-color="#8f7fd6"/>
+</linearGradient></defs>
+<rect width="800" height="190" rx="18" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-width="1.1" opacity="0.5"><line x1="400" y1="95" x2="740" y2="95"/>
+<line x1="400" y1="95" x2="694" y2="139"/>
+<line x1="400" y1="95" x2="570" y2="171"/>
+<line x1="400" y1="95" x2="400" y2="183"/>
+<line x1="400" y1="95" x2="230" y2="171"/>
+<line x1="400" y1="95" x2="106" y2="139"/>
+<line x1="400" y1="95" x2="60" y2="95"/>
+<line x1="400" y1="95" x2="106" y2="51"/>
+<line x1="400" y1="95" x2="230" y2="19"/>
+<line x1="400" y1="95" x2="400" y2="7"/>
+<line x1="400" y1="95" x2="570" y2="19"/>
+<line x1="400" y1="95" x2="694" y2="51"/>
+<polyline points="485,95 468,105 442,114 400,115 358,114 332,105 315,95 332,85 357,76 400,75 442,76 468,85 485,95" fill="none"/>
+<polyline points="553,95 522,113 476,129 400,131 324,129 278,113 247,95 278,77 323,61 400,59 476,61 522,77 553,95" fill="none"/>
+<polyline points="621,95 576,121 510,145 400,148 290,145 224,121 179,95 224,69 289,45 400,42 510,45 576,69 621,95" fill="none"/>
+<polyline points="689,95 630,129 544,160 400,164 256,160 170,129 111,95 170,61 255,30 400,26 544,30 630,61 689,95" fill="none"/>
+<polyline points="740,95 671,135 570,171 400,176 230,171 129,135 60,95 129,55 230,19 400,14 570,19 671,55 740,95" fill="none"/></g>
+<path d="M346 43 L347.05 44.95 L349 46 L347.05 47.05 L346 49 L344.95 47.05 L343 46 L344.95 44.95 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></path>
+<path d="M89 143 L89.7 144.3 L91 145 L89.7 145.7 L89 147 L88.3 145.7 L87 145 L88.3 144.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M74 135 L74.7 136.3 L76 137 L74.7 137.7 L74 139 L73.3 137.7 L72 137 L73.3 136.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.9s" repeatCount="indefinite"/></path>
+<path d="M459 113 L459.7 114.3 L461 115 L459.7 115.7 L459 117 L458.3 115.7 L457 115 L458.3 114.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/></path>
+<path d="M579 114 L579.7 115.3 L581 116 L579.7 116.7 L579 118 L578.3 116.7 L577 116 L578.3 115.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></path>
+<path d="M141 61 L142.4 63.6 L145 65 L142.4 66.4 L141 69 L139.6 66.4 L137 65 L139.6 63.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></path>
+<path d="M78 151 L79.4 153.6 L82 155 L79.4 156.4 L78 159 L76.6 156.4 L74 155 L76.6 153.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M241 15 L242.4 17.6 L245 19 L242.4 20.4 L241 23 L239.6 20.4 L237 19 L239.6 17.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/></path>
+<path d="M311 113 L311.7 114.3 L313 115 L311.7 115.7 L311 117 L310.3 115.7 L309 115 L310.3 114.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.7s" repeatCount="indefinite"/></path>
+<path d="M599 82 L600.4 84.6 L603 86 L600.4 87.4 L599 90 L597.6 87.4 L595 86 L597.6 84.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></path>
+<path d="M200 30 L201.4 32.6 L204 34 L201.4 35.4 L200 38 L198.6 35.4 L196 34 L198.6 32.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.7s" repeatCount="indefinite"/></path>
+<path d="M207 101 L207.7 102.3 L209 103 L207.7 103.7 L207 105 L206.3 103.7 L205 103 L206.3 102.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.7s" repeatCount="indefinite"/></path>
+<path d="M79 150 L79.7 151.3 L81 152 L79.7 152.7 L79 154 L78.3 152.7 L77 152 L78.3 151.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></path>
+<path d="M523 178 L524.4 180.6 L527 182 L524.4 183.4 L523 186 L521.6 183.4 L519 182 L521.6 180.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.5s" repeatCount="indefinite"/></path>
+<path d="M336 123 L337.4 125.6 L340 127 L337.4 128.4 L336 131 L334.6 128.4 L332 127 L334.6 125.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.3s" repeatCount="indefinite"/></path>
+<path d="M385 82 L385.7 83.3 L387 84 L385.7 84.7 L385 86 L384.3 84.7 L383 84 L384.3 83.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></path>
+<path d="M730 68 L730.7 69.3 L732 70 L730.7 70.7 L730 72 L729.3 70.7 L728 70 L729.3 69.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.7s" repeatCount="indefinite"/></path>
+<path d="M552 131 L553.05 132.95 L555 134 L553.05 135.05 L552 137 L550.95 135.05 L549 134 L550.95 132.95 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" repeatCount="indefinite"/></path>
+<path d="M309 161 L309.7 162.3 L311 163 L309.7 163.7 L309 165 L308.3 163.7 L307 163 L308.3 162.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.0s" repeatCount="indefinite"/></path>
+<path d="M443 47 L444.05 48.95 L446 50 L444.05 51.05 L443 53 L441.95 51.05 L440 50 L441.95 48.95 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.0s" repeatCount="indefinite"/></path>
+<path d="M515 113 L515.7 114.3 L517 115 L515.7 115.7 L515 117 L514.3 115.7 L513 115 L514.3 114.3 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.3s" repeatCount="indefinite"/></path>
+<path d="M94 146 L95.4 148.6 L98 150 L95.4 151.4 L94 154 L92.6 151.4 L90 150 L92.6 148.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></path>
+<path d="M336 91 L337.4 93.6 L340 95 L337.4 96.4 L336 99 L334.6 96.4 L332 95 L334.6 93.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M523 153 L524.05 154.95 L526 156 L524.05 157.05 L523 159 L521.95 157.05 L520 156 L521.95 154.95 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.9s" repeatCount="indefinite"/></path>
+<path d="M110 74 L111.05 75.95 L113 77 L111.05 78.05 L110 80 L108.95 78.05 L107 77 L108.95 75.95 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" repeatCount="indefinite"/></path>
+<path d="M81 19 L82.4 21.6 L85 23 L82.4 24.4 L81 27 L79.6 24.4 L77 23 L79.6 21.6 Z" fill="#fff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" repeatCount="indefinite"/></path>
+
+<g transform="translate(118 62)">
+  <path d="M26 -34 A40 40 0 1 0 26 34 A32 32 0 1 1 26 -34 Z" fill="#fdf6d8"/>
+  <circle cx="-8" cy="-6" r="3" fill="#241b52"/>
+  <path d="M-16 8 Q -8 13 0 8" stroke="#241b52" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="2" cy="4" rx="5" ry="3" fill="#f5a9c0" opacity="0.85"/>
+</g>
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 -14;0 16;0 -14" dur="5s" repeatCount="indefinite"/>
+  <line x1="668" y1="-20" x2="668" y2="66" stroke="#ffffff" stroke-width="1.3" opacity="0.85"/>
+  <g stroke="#2b2140" stroke-width="3.6" stroke-linecap="round" fill="none">
+    <path d="M656 76 L640 64 L630 74"/><path d="M656 84 L638 84 L628 94"/>
+    <path d="M680 76 L696 64 L706 74"/><path d="M680 84 L698 84 L708 94"/>
+  </g>
+  <ellipse cx="668" cy="88" rx="15" ry="13" fill="#3a2c55"/>
+  <circle cx="668" cy="72" r="10" fill="#4b3a6e"/>
+  <circle cx="664" cy="70" r="2.6" fill="#fff"/><circle cx="672" cy="70" r="2.6" fill="#fff"/>
+  <ellipse cx="659" cy="76" rx="3" ry="2" fill="#f5a9c0"/><ellipse cx="677" cy="76" rx="3" ry="2" fill="#f5a9c0"/>
+  <path d="M668 50 l2 4.4 4.4 2 -4.4 2 -2 4.4 -2 -4.4 -4.4 -2 4.4 -2 Z" fill="#f5c2e7"/>
+</g>
+<text x="400" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#ffffff" letter-spacing="3">spider-web</text>
+<text x="400" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#e6defc">small tools, strange ideas</text>
+</svg>
