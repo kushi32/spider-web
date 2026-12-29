@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕷️ spider-web
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1a1446,50:6d5bb5,100:f5c2e7&text=spider-web&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=small%20tools,%20strange%20ideas&descAlignY=58&descSize=17" width="100%"/>
 
 [▶ live demo](https://kushi32.github.io/spider-web/)
 
