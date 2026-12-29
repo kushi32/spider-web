@@ -2,11 +2,12 @@
 
 # 🕷️ spider-web
 
+![spider walking](assets/spider-walk.svg)
+
+[▶ live demo](https://kushi32.github.io/spider-web/)
+
 ![demo](assets/demo.gif)
 
-[![live demo](https://img.shields.io/badge/live-demo-b7a6e8?style=for-the-badge)](https://kushi32.github.io/spider-web/)
-[![stars](https://img.shields.io/github/stars/kushi32/spider-web?style=for-the-badge&color=f5c2e7)](https://github.com/kushi32/spider-web/stargazers)
-[![last commit](https://img.shields.io/github/last-commit/kushi32/spider-web?style=for-the-badge&color=a6e3a1)](https://github.com/kushi32/spider-web/commits)
 
 </div>
 
