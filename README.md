@@ -2,8 +2,6 @@
 
 # 🕷️ spider-web
 
-![spider walking](assets/spider-walk.svg)
-
 [▶ live demo](https://kushi32.github.io/spider-web/)
 
 ![demo](assets/demo.gif)
