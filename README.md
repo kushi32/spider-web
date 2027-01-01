@@ -43,3 +43,12 @@ lavender, moon and stars, project cards, cute doodles.
 </details>
 
 Open either file in a browser, or visit the live demo.
+
+## what i learned
+
+- inverse kinematics for legs that step in an alternating tetrapod gait
+- spring physics for silk strands that feel stretchy instead of rigid
+- anchoring webs to real page elements so the spider feels like it lives on the page
+
+
+
